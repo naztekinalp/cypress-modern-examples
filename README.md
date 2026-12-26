@@ -1,22 +1,31 @@
 # Cypress Modern Examples
 
-Clean, production-ready Cypress examples for UI and API testing.
+> Clean, maintainable, production-ready Cypress patterns.
 
-## Structure
-- `cypress/e2e/` — test specs
-- `cypress/support/` — custom commands & utilities
-- `cypress.config.js` — configuration
+A curated set of modern Cypress examples focused on real-world structure, custom commands, API + UI testing, and best practices.
 
-## Key Patterns
-- Custom commands for login, API helpers
-- Data-driven tests
+## What's inside
+
+- Proper project structure
+- Custom commands
+- Data-driven patterns
 - Network intercepts
-- Best practices for maintainability
+- Configuration best practices
 
 ## Getting Started
+
 ```bash
 npm install
 npx cypress open
 ```
 
-More examples coming soon.
+## Roadmap
+
+- [ ] More real-world scenarios
+- [ ] CI configuration examples
+- [ ] Component testing examples
+- [ ] Visual testing integration
+
+---
+
+**Naz Tekinalp** — Modern test automation examples.
